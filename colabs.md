@@ -1,4 +1,4 @@
-# Collabs
+# Colabs
 
 ## Ejs de la práctica con python
 
